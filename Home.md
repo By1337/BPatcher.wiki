@@ -152,8 +152,8 @@ public class ExamplePatch implements Patcher {
 3. Создайте следующий метод и поместите его в любой класс:
 
 ```java
-public static InputStream getInputStream(String name) {
-    if (ClassUtil.class.getClassLoader() instanceof PatcherClassLoader patcherClassLoader) {
+public InputStream getInputStream(String name) {
+    if (this.getClass().getClassLoader() instanceof PatcherClassLoader patcherClassLoader) {
         ZipEntry entry = patcherClassLoader.getJar().getJarEntry(name);
         if (entry != null) {
             try {
