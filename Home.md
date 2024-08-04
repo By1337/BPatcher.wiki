@@ -117,7 +117,7 @@ public class ExamplePatch implements Patcher {
 
     @Override
     public String targetClass() {
-        return "полное.имя.класса.КоторыйМыХотимМодифицировать";
+        return "полное/имя/класса/КоторыйМыХотимМодифицировать";
     }
 
     @Override
